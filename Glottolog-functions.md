@@ -52,5 +52,12 @@ country.lang(c("Udi", "Laz"), intersection = TRUE)
 [1] "Georgia"
 ```
 ## 1.3 Spell Checker: look carefully at warnings!
+There are some functions that take as an input country names. Unfortunately, some countries have alternative names, so it is better to save user trouble and let him not to figure out, which name is stored in database: _Brazil_ or _Federative Republic of Brazil_. So I collected all alternative country names and user is free to choose any of them:
+```R
+lang.country("Cape Verde")
+[1] "Kabuverdianu" "Portuguese"
+lang.country("Cabo Verde")
+[1] "Kabuverdianu" "Portuguese" 
+```
 Languoids
-Alternative country names
+
