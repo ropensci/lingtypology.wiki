@@ -52,3 +52,5 @@ country.lang(c("Udi", "Laz"), intersection = TRUE)
 [1] "Georgia"
 ```
 ## 1.3 Spell Checker: look carefully at warnings!
+Languoids
+Alternative country names
