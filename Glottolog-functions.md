@@ -61,7 +61,7 @@ lang.country("Cabo Verde")
 head(lang.country("UK"))
 [1] "Ta'izzi-Adeni Arabic"  "Antigua and Barbuda Creole English" "Assyrian Neo-Aramaic"  "Old English (ca. 450-1100)"  "Moroccan Arabic" "Bengali"     
 ```
-All functions which take language vector are enriched with some kind of a spell checker. If a language from a query is absent  in the database, functions return a warning message containing a set of candidates with the minimal Levenshtein distance from the language from the query.
+All functions which take languoid vector are enriched with some kind of a spell checker. If a languoid from a query is absent  in the database, functions return a warning message containing a set of candidates with the minimal Levenshtein distance from the languoid from the query.
 ```R
 aff.lang("Adyge")
 [1] NA
