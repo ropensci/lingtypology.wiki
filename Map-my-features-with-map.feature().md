@@ -5,7 +5,7 @@ map.feature(c("Adyghe", "Kabardian", "Abkhazian", "Abaza"))
 ```
 ![](https://raw.githubusercontent.com/agricolamz/lingtypology/master/images/1.jpeg)
 
-As it shown on the picture above, this function generates an interactive Leaflet map with a control feature which allows users to toggle the visibility of groups. All specific points on the map have a pop-up box that appears when markers are clicked. By default, there is a languoid name which is linked to the glottolog site.
+As it shown on the picture above, this function generates an interactive Leaflet map with a control feature which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked. By default, there is a languoid name which is linked to the glottolog site.
 
 ## Set features
 Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
