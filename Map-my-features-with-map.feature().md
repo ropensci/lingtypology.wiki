@@ -11,14 +11,14 @@ As it shown on the picture above, this function generates an interactive Leaflet
 The goal of this package is easy mapping of the types, discovered by linguistic typologist. So the list of the languoids and corespondent features of the world's languages can be stored in `data.frame`:
 ```R
 df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
-                                  features = c("polysynthetic", "polysynthetic", "fusion", "fusion", "fusion"))
+                                  features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
 df
 #        language               features
 # 1        Adyghe  polysynthetic
 # 2  Kabardian  polysynthetic
-# 3          Polish                  fusion
-# 4       Russian                 fusion
-# 5   Bulgarian                 fusion
+# 3          Polish               fusional
+# 4       Russian               fusional
+# 5   Bulgarian               fusional
 ```
 Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
 ```R
