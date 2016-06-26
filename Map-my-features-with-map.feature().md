@@ -3,6 +3,8 @@ The most important part of this package is the function `map.feature`. This func
 ```R
 map.feature(c("Adyghe", "Kabardian", "Abkhazian", "Abaza"))
 ```
+![](https://drive.google.com/file/d/0B51EQXLyWukCTVpaNllBNWhNX0k/view?usp=sharing)
+
 ## Set features
 Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
 ```R
