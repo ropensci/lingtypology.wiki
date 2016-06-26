@@ -1,9 +1,10 @@
 ## Base maps
-The most important part of this package is the function `map.feature`. This function allows an easy way to produce maps as in known projects within [the Cross-Linguistic Linked Data philosophy](http://clld.org/), such as [WALS](http://wals.info/) and [Glottolog](http://glottolog.org/):
+The most important part of this `lingtypology` package is the function `map.feature`. This function allows an easy producing maps as in known projects within [the Cross-Linguistic Linked Data philosophy](http://clld.org/), such as [WALS](http://wals.info/) and [Glottolog](http://glottolog.org/):
 ```R
 map.feature(c("Adyghe", "Kabardian", "Abkhazian", "Abaza"))
 ```
-![](https://drive.google.com/file/d/0B51EQXLyWukCTVpaNllBNWhNX0k/view?usp=sharing)
+![](https://raw.githubusercontent.com/agricolamz/lingtypology/master/images/1.jpeg)
+As it shown on the picture above, this function generates an interactive map with a control feature which allows users to toggle the visibility of groups. All specific points on the map have a pop-up box that appears when markers are clicked. By default, there is a languoid name which is linked to the glottolog site.
 
 ## Set features
 Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
