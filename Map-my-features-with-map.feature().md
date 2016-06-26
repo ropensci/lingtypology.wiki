@@ -12,6 +12,13 @@ The goal of this package is easy mapping of the types, discovered by linguistic 
 ```R
 df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
                                   features = c("polysynthetic", "polysynthetic", "fusion", "fusion", "fusion"))
+df
+#        language               features
+# 1        Adyghe  polysynthetic
+# 2  Kabardian  polysynthetic
+# 3          Polish                  fusion
+# 4       Russian                 fusion
+# 5   Bulgarian                 fusion
 ```
 Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
 ```R
