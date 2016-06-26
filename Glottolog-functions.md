@@ -65,7 +65,7 @@ All functions which take language vector are enriched with some kind of a spell 
 ```R
 aff.lang("Adyge")
 [1] NA
-Warning message:
+_Warning message:
 In is.glottolog(x[i], response = T) :
-Languoid Adyge is absent in our database. Did you mean Aduge, Adyghe?
+Languoid Adyge is absent in our database. Did you mean Aduge, Adyghe?_
 ```
