@@ -1,4 +1,4 @@
-This package is based on the [Glottolog database (v. 2.7)](http://glottolog.org/), so `lingtypology` have some functions to get data from that database.
+This package is based on the [Glottolog database (v. 2.7)](http://glottolog.org/), so `lingtypology` has some functions to get data from that database.
 ### 1.1 Comand name's syntax
 Most of all functions in `lingtypology` have the same syntax: **what you need.what you have**. Most of them are based on _languoid name_.
 * **aff.lang()** — get affiliation by languoid
@@ -15,11 +15,11 @@ Some of them help to define a vector of languoids.
 The most important function creates an interactive map based on features and languoids sets (see the [the next section](https://github.com/agricolamz/lingtypology/wiki/2.-Creating-maps))
 * **map.feature()**
 
-So, it is clear, that form the [Glottolog database (v. 2.7)](http://glottolog.org/) only languoid names, ISO codes, genealogical affiliation, macro area, countries, and coordinates are taken.
+So, it is clear, that from the [Glottolog database (v. 2.7)](http://glottolog.org/) only languoid names, ISO codes, genealogical affiliation, macro area, countries, and coordinates have been taken.
 
 ## 1.2 Using base functions
-All functions introduced in the previous section are regular functions, so you can get into
-* a regular strings
+All functions introduced in the previous section are regular functions, so you can get into them
+* a regular string
 ```R
 iso.lang("Adyghe")
 [1] "ady"
@@ -38,12 +38,12 @@ lang <- c("Adyghe", "Russian")
 aff.lang(lang)
 [1] "Abkhaz-Adyge, Circassian"  "Indo-European, Balto-Slavic, Slavic, East Slavic"
 ```
-*  other function. For example, lets try to get vector of ISO codes for East Slavic languages
+*  other functions. For example, lets try to get vector of ISO codes for East Slavic languages
 ```R
 iso.lang(lang.aff("East Slavic"))
 [1] "bel" "orv" "rue" "rus" "ukr"
 ```
-Behavior of the most functions is rather predictable. But the function `country.lang` have an additional feature. By default this functions takes a vector of languages and return a vector of countries.  But if you set argument `intersection = TRUE`,  then the function return a vector of countries, where all languoids from the query are spoken.
+Behavior of the most functions is rather predictable. But the function `country.lang`  has an additional feature. By default this function takes a vector of languages and returns a vector of countries.  But if you set argument `intersection = TRUE`,  then the function return a vector of countries, where all languoids from the query are spoken.
 ```R
 country.lang(c("Udi", "Laz"))
 [1] "Russian Federation (Asia), Georgia, Azerbaijan, Turkmenistan"   
@@ -62,4 +62,3 @@ head(lang.country("UK"))
 [1] "Ta'izzi-Adeni Arabic"  "Antigua and Barbuda Creole English" "Assyrian Neo-Aramaic"  "Old English (ca. 450-1100)"  "Moroccan Arabic" "Bengali"     
 ```
 Languoids
-
