@@ -8,6 +8,11 @@ map.feature(c("Adyghe", "Kabardian", "Abkhazian", "Abaza"))
 As it shown on the picture above, this function generates an interactive Leaflet map with a control feature which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked. By default, there is a languoid name which is linked to the glottolog site.
 
 ## Set features
+The goal of this package is easy mapping of the types, discovered by linguistic typologist. So the list of the languoids and corespondent features of the world's languages can be stored in `data.frame`:
+```R
+df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
+                                  features = c("polysynthetic", "polysynthetic", "fusion", "fusion", "fusion"))
+```
 Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
 ```R
 map.feature(c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
