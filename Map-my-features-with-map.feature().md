@@ -20,6 +20,10 @@ df
 # 4       Russian               fusional
 # 5   Bulgarian               fusional
 ```
+Now all is prepared for a map:
+```R
+map.feature(languages = df$language, features = df$features)
+```
 Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
 ```R
 map.feature(c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
