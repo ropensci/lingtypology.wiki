@@ -1,7 +1,7 @@
 ## Base maps
-Вообще данный пакет задумывался для картографирования, этим в данном пакете занимается функция `map.feature`. Давайте отметим на карте все абхазо-адыгские языки:
+The most important part of this package is the function `map.feature`. This function allows an easy way to produce maps as in known projects within [the Cross-Linguistic Linked Data philosophy](http://clld.org/), such as [WALS](http://wals.info/) and [Glottolog](http://glottolog.org/):
 ```R
-map.feature(lang.aff("Abkhaz-Adyge"))
+map.feature(c("Adyghe", "Kabardian", "Abkhazian", "Abaza"))
 ```
 ## Set features
 Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
