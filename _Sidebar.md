@@ -1,7 +1,7 @@
 * [Home](https://github.com/agricolamz/lingtypology/wiki)
   * [Installation](https://github.com/agricolamz/lingtypology/wiki#installation)
 * [Glottolog Functions](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions)
-  * [Comand Name's Syntax](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions#11-comand-names-syntax)
+  * [Command Name's Syntax](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions#11-command-names-syntax)
   * [Base Functions](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions#12-using-base-functions)
   * [Spell Checker](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions#13-spell-checker-look-carefully-at-warnings)
 * [Creating Maps](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature())
@@ -9,3 +9,4 @@
   * [Set Features](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-features)
   * [Set Pop-ups](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-pop-ups)
   * [Set Coordinates](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-coordinates)
+  * [Set Colors](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-colors)
