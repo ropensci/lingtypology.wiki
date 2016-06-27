@@ -78,4 +78,10 @@ map.feature(languages = circassian$language,
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/6.jpeg)
 
 ## Set colors
-By default, colors are chosen randomly, but user can set their own colors using argument `color`.
+By default colors are chosen randomly, but user can set their own colors using argument `color`:
+```R
+df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
+                                   features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
+map.feature(languages = df$language, features = df$features, color = c("yellowgreen", "navy"))
+```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/7.jpeg)
