@@ -1,9 +1,9 @@
-## Base maps
+## Base map
 The most important part of this `lingtypology` package is the function `map.feature`. This function allows an easy producing maps as in known projects within [the Cross-Linguistic Linked Data philosophy](http://clld.org/), such as [WALS](http://wals.info/) and [Glottolog](http://glottolog.org/):
 ```R
 map.feature(c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"))
 ```
-![](https://raw.githubusercontent.com/agricolamz/lingtypology/master/images/1.jpeg)
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/1.jpeg)
 
 As it shown on the picture above, this function generates an interactive Leaflet map with a control feature which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked (more about how to edit pop-up boxes see [below](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-pop-ups)). By default, there are languoid names which are linked to the glottolog site.
 
@@ -38,7 +38,19 @@ map.feature(df$language, df$features, title = "morphological type")
 ```
 ![](https://raw.githubusercontent.com/agricolamz/lingtypology/master/images/3.jpeg)
 
-## Set pop-ups
+## Set pop-up boxes
+Sometimes it is good to add some additional features or information to pop-up boxes, e.g. language affiliation,  references or even examples. First step is creating a vector of strings in our dataframe:
+```R
+df$popup <- aff.lang(df$language)
+```
+The function `aff.lang()`  creates a vector of genealogical affiliations that can be easily mapped: 
+```R
+map.feature(languages = df$language, features = df$features, popup = df$popup)
+```
+Same as before, it is not necessary to name all arguments, so the same result can be obtained by this:
+```R
+map.feature(df$language, df$features, df$popup)
+```
 
 ## Set coordinates
 Функция `map.feature` может принимать и координаты на вход (аргументы `latitude` и `longitude`). Таким образом можно отмечать, например, диалекты или населенные пункты:
