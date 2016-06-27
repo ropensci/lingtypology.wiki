@@ -1,5 +1,5 @@
 This package is based on the [Glottolog database (v. 2.7)](http://glottolog.org/), so `lingtypology` has some functions to get data from that database.
-### 1.1 Comand name's syntax
+### 1.1 Command name's syntax
 Most of all functions in `lingtypology` have the same syntax: **what you need.what you have**. Most of them are based on _languoid name_.
 * **aff.lang()** — get affiliation by languoid
 * **area.lang()** — get macro area by languoid
