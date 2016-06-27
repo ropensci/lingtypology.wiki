@@ -20,7 +20,7 @@ df
 # 4       Russian       fusional
 # 5     Bulgarian       fusional
 ```
-Now all is prepared for a map:
+Now everything is prepared for a map:
 ```R
 map.feature(languages = df$language, features = df$features)
 ```
