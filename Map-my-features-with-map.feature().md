@@ -53,6 +53,17 @@ Same as before, it is not necessary to name all arguments, so the same result ca
 ```R
 map.feature(df$language, df$features, df$popup)
 ```
+Pop-up strings can contain HTML tags, so it easy to insert a link, couple of lines or table. Here is an example, where pop-up boxes contain a language examples:
+```R
+# change a df$popup vector
+df$popup <- c ("sɐ s-ɐ-k'ʷɐ<br> 1sg 1sg.abs-dyn-go<br>'I go'",
+                                 "sɐ s-o-k'ʷɐ<br> 1sg 1sg.abs-dyn-go<br>'I go'",
+                                 "id-ę<br> go-1sg.npst<br> 'I go'",
+                                 "ya id-u<br> 1sg go-1sg.npst <br> 'I go'",
+                                 "id-a<br> go-1sg.prs<br> 'I go'")
+# create a map
+map.feature(df$language, df$features, df$popup)
+```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/5.jpeg)
 ## Set coordinates
 Функция `map.feature` может принимать и координаты на вход (аргументы `latitude` и `longitude`). Таким образом можно отмечать, например, диалекты или населенные пункты:
