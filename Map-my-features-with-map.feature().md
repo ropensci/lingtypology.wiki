@@ -5,7 +5,7 @@ map.feature(c("Adyghe", "Kabardian", "Abkhazian", "Abaza"))
 ```
 ![](https://raw.githubusercontent.com/agricolamz/lingtypology/master/images/1.jpeg)
 
-As it shown on the picture above, this function generates an interactive Leaflet map with a control feature which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked. By default, there is a languoid name which is linked to the glottolog site.
+As it shown on the picture above, this function generates an interactive Leaflet map with a control feature which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked (more about how to edit pop-up boxes see [below](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-pop-ups)). By default, there are languoid names which are linked to the glottolog site.
 
 ## Set features
 The goal of this package is easy mapping of the types, discovered by linguistic typologist. So the list of the languoids and corespondent features of the world's languages can be stored in `data.frame`:
@@ -24,12 +24,13 @@ Now all is prepared for a map:
 ```R
 map.feature(languages = df$language, features = df$features)
 ```
-Любую точку можно отключить, можно приблизится и удалится. Но никакая типология не мыслит себя без типов. В нашем примере вставим два вектора: в первом перечислим языки, а в следующем признаки:
-```R
-map.feature(c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
-c("polysynthetic", "polysynthetic", "fusion", "fusion", "fusion"))
+![](https://raw.githubusercontent.com/agricolamz/lingtypology/master/images/2.jpeg)
+
+As in most R functions, it is not necessary to name all arguments, so the same result can be obtained by this:
+ ```R
+map.feature(df$language, df$features)
 ```
-Функция сама сгрупировала все точки по признаку, раскрасила их и пересчитала.
+As it shown on the picture above, all points are grouped by feature, colored and counted. As before a pop-up box appears when markers are clicked. A control feature allows users to toggle the visibility of points grouped by feature.
 
 Если ткнуть в точку, то она подсветиться и покажет язык, который данной точкой обозначен. Внутри появившегося окошка доступна ссылка, которая ведет на glottolog. Если же добавить еще один аргумент `popup`, то тогда к кроме названия языка будет отображаться интересующая информация. В нашем примере отображаться будут типы.
 ```R
