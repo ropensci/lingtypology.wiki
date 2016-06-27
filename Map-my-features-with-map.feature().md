@@ -11,14 +11,14 @@ As it shown on the picture above, this function generates an interactive Leaflet
 The goal of this package is easy mapping of the types, discovered by linguistic typologist. So the list of the languoids and corespondent features of the world's languages can be stored in `data.frame`:
 ```R
 df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
-                                  features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
+                 features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
 df
-#        language               features
+#        language       features
 # 1        Adyghe  polysynthetic
-# 2  Kabardian  polysynthetic
-# 3          Polish               fusional
-# 4       Russian               fusional
-# 5   Bulgarian               fusional
+# 2     Kabardian  polysynthetic
+# 3        Polish       fusional
+# 4       Russian       fusional
+# 5     Bulgarian       fusional
 ```
 Now all is prepared for a map:
 ```R
@@ -57,10 +57,10 @@ Pop-up strings can contain HTML tags, so it easy to insert a link, couple of lin
 ```R
 # change a df$popup vector
 df$popup <- c ("sɐ s-ɐ-k'ʷɐ<br> 1sg 1sg.abs-dyn-go<br>'I go'",
-                                "sɐ s-o-k'ʷɐ<br> 1sg 1sg.abs-dyn-go<br>'I go'",
-                                "id-ę<br> go-1sg.npst<br> 'I go'",
-                                "ya id-u<br> 1sg go-1sg.npst <br> 'I go'",
-                                "id-a<br> go-1sg.prs<br> 'I go'")
+               "sɐ s-o-k'ʷɐ<br> 1sg 1sg.abs-dyn-go<br>'I go'",
+               "id-ę<br> go-1sg.npst<br> 'I go'",
+               "ya id-u<br> 1sg go-1sg.npst <br> 'I go'",
+               "id-a<br> go-1sg.prs<br> 'I go'")
 # create a map
 map.feature(df$language, df$features, df$popup)
 ```
@@ -70,10 +70,10 @@ map.feature(df$language, df$features, df$popup)
 Users can set their own coordinates using arguments `latitude` and `longitude`. I will illustrate it with a dataset `circassian` built into a package `lingtypology`. This dataset comes from fieldworks during the 2011-2016 and contain list of Circassian villages
 ```R
 map.feature(languages = circassian$language,
-                           features = circassian$languoid,
-                           popup = circassian$village,
-                           latitude = circassian$latitude,
-                           longitude = circassian$longitude)
+            features = circassian$languoid,
+            popup = circassian$village,
+            latitude = circassian$latitude,
+            longitude = circassian$longitude)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/6.jpeg)
 
@@ -81,7 +81,7 @@ map.feature(languages = circassian$language,
 By default colors are chosen randomly, but user can set their own colors using argument `color`:
 ```R
 df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
-                                   features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
+                 features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
 map.feature(languages = df$language, features = df$features, color = c("yellowgreen", "navy"))
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/7.jpeg)
