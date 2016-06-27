@@ -67,7 +67,7 @@ map.feature(df$language, df$features, df$popup)
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/5.jpeg)
 
 ## Set coordinates
-Users can set their own set of coordinates using arguments `latitude` and `longitude`. I will illustrate it with a dataset `circassian` built into a package `lingtypology`. This dataset comes from fieldworks during the 2011-2016 and contain list of Circassian villages
+Users can set their own coordinates using arguments `latitude` and `longitude`. I will illustrate it with a dataset `circassian` built into a package `lingtypology`. This dataset comes from fieldworks during the 2011-2016 and contain list of Circassian villages
 ```R
 map.feature(languages = circassian$language,
                            features = circassian$languoid,
@@ -76,3 +76,6 @@ map.feature(languages = circassian$language,
                            longitude = circassian$longitude)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/6.jpeg)
+
+## Set colors
+By default, colors are chosen randomly, but user can set their own colors using argument `color`.
