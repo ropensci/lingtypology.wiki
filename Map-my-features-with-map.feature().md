@@ -24,7 +24,7 @@ Now all is prepared for a map:
 ```R
 map.feature(languages = df$language, features = df$features)
 ```
-![](https://raw.githubusercontent.com/agricolamz/lingtypology/master/images/2.jpeg)
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/2.jpeg)
 
 As in most R functions, it is not necessary to name all arguments, so the same result can be obtained by this:
  ```R
@@ -36,7 +36,7 @@ There is a `title` argument for adding a title to the legend:
  ```R
 map.feature(df$language, df$features, title = "morphological type")
 ```
-![](https://raw.githubusercontent.com/agricolamz/lingtypology/master/images/3.jpeg)
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/3.jpeg)
 
 ## Set pop-up boxes
 Sometimes it is good to add some additional features or information to pop-up boxes, e.g. language affiliation,  references or even examples. First step is creating a vector of strings in our dataframe:
@@ -47,11 +47,13 @@ The function `aff.lang()`  creates a vector of genealogical affiliations that ca
 ```R
 map.feature(languages = df$language, features = df$features, popup = df$popup)
 ```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/4.jpeg)
+
 Same as before, it is not necessary to name all arguments, so the same result can be obtained by this:
 ```R
 map.feature(df$language, df$features, df$popup)
 ```
-
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/5.jpeg)
 ## Set coordinates
 Функция `map.feature` может принимать и координаты на вход (аргументы `latitude` и `longitude`). Таким образом можно отмечать, например, диалекты или населенные пункты:
 ```R
