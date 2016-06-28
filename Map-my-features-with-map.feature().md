@@ -5,7 +5,7 @@ map.feature(c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"))
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/1.jpeg)
 
-As it shown on the picture above, this function generates an interactive Leaflet map with a control feature which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked (more about how to edit pop-up boxes see [below](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-pop-ups)). By default, there are languoid names which are linked to the glottolog site.
+As it shown on the picture above, this function generates an interactive Leaflet map with a control box which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked (more about how to edit pop-up boxes see [below](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-pop-ups)). By default, there are languoid names which are linked to the glottolog site.
 
 ## Set features
 The goal of this package is easy mapping of the types, discovered by linguistic typologist. So the list of the languoids and corespondent features of the world's languages can be stored in `data.frame`:
@@ -85,3 +85,10 @@ df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulga
 map.feature(languages = df$language, features = df$features, color = c("yellowgreen", "navy"))
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/7.jpeg)
+
+## Set control box
+The `map.feature` function automatically generates a control box which allows users to toggle the visibility of points or features. Some times it can become useless, since there are huge amount of points or features. For this purpose there is an argument `control` in the `map.feature` function:
+```R
+map.feature(lang.aff("Sign"), control = FALSE)
+```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/8.jpeg)
