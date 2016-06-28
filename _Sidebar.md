@@ -10,3 +10,4 @@
   * [Set Pop-ups](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-pop-ups)
   * [Set Coordinates](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-coordinates)
   * [Set Colors](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-colors)
+  * [Set Control Box](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-control-box)
