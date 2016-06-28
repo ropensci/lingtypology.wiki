@@ -89,6 +89,6 @@ map.feature(languages = df$language, features = df$features, color = c("yellowgr
 ## Set control box
 The `map.feature` function automatically generates a control box which allows users to toggle the visibility of points or features. Some times it can become useless, since there are huge amount of points or features. For this purpose there is an argument `control` in the `map.feature` function:
 ```R
-map.feature(lang.aff("Sign"), control = FALSE)
+map.feature(lang.aff("Sign Language"), control = FALSE)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/8.jpeg)
