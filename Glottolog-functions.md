@@ -52,7 +52,7 @@ country.lang(c("Udi", "Laz"), intersection = TRUE)
 [1] "Georgia"
 ```
 ## 1.3 Spell Checker: look carefully at warnings!
-There are some functions that take as an input country names. Unfortunately, some countries have alternative names, so it is better to save user trouble and let him not to figure out, which name is stored in database: _Ivory Coast_ or _Cote d'Ivoire_. So all official country names and standard abbreviation are stored in database:
+There are some functions that take country names as an input. Unfortunately, some countries have alternative names, so it is better to save users trouble and let them not to figure out exact name stored in database: _Ivory Coast_ or _Cote d'Ivoire_. So all official country names and standard abbreviations are stored in database:
 ```R
 lang.country("Cape Verde")
 [1] "Kabuverdianu" "Portuguese"
