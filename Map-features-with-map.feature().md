@@ -1,14 +1,14 @@
 ## Base map
-The most important part of this `lingtypology` package is the function `map.feature`. This function allows an easy producing maps as in known projects within [the Cross-Linguistic Linked Data philosophy](http://clld.org/), such as [WALS](http://wals.info/) and [Glottolog](http://glottolog.org/):
+The most important part of this `lingtypology` package is the function `map.feature`. This function allows to produce maps similar to known projects within [the Cross-Linguistic Linked Data philosophy](http://clld.org/), such as [WALS](http://wals.info/) and [Glottolog](http://glottolog.org/):
 ```R
 map.feature(c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"))
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/1.jpeg)
 
-As it shown on the picture above, this function generates an interactive Leaflet map with a control box which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked (more about how to edit pop-up boxes see [below](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-pop-ups)). By default, there are languoid names which are linked to the glottolog site.
+As it shown on the picture above, this function generates an interactive Leaflet map with a control box which allows users to toggle the visibility of any point. All specific points on the map have a pop-up box that appears when markers are clicked (more about editing pop-up boxes see [below](https://github.com/agricolamz/lingtypology/wiki/Map-my-features-with-map.feature()#set-pop-ups)). By default, there are languoid names linked to the glottolog site.
 
 ## Set features
-The goal of this package is easy mapping of the types, discovered by linguistic typologist. So the list of the languoids and corespondent features of the world's languages can be stored in `data.frame`:
+The goal of this package is to help linguistic typologist with mapping language types. So the list of the languoids and corespondent features of the world's languages can be stored in `data.frame`:
 ```R
 df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
                  features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
@@ -26,7 +26,7 @@ map.feature(languages = df$language, features = df$features)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/2.jpeg)
 
-As in most R functions, it is not necessary to name all arguments, so the same result can be obtained by this:
+Like in most R functions, it is not necessary to name all arguments, so the same result can be obtained by:
  ```R
 map.feature(df$language, df$features)
 ```
@@ -49,11 +49,11 @@ map.feature(languages = df$language, features = df$features, popup = df$popup)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/4.jpeg)
 
-Same as before, it is not necessary to name all arguments, so the same result can be obtained by this:
+Like before, it is not necessary to name all arguments, so the same result can be obtained by this:
 ```R
 map.feature(df$language, df$features, df$popup)
 ```
-Pop-up strings can contain HTML tags, so it easy to insert a link, couple of lines or table. Here is an example, where pop-up boxes contain a language examples:
+Pop-up strings can contain HTML tags, so it is easy to insert a link, couple of lines or table. Here is how pop-up boxes can demonstraint language examples:
 ```R
 # change a df$popup vector
 df$popup <- c ("sɐ s-ɐ-k'ʷɐ<br> 1sg 1sg.abs-dyn-go<br>'I go'",
@@ -67,7 +67,7 @@ map.feature(df$language, df$features, df$popup)
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/5.jpeg)
 
 ## Set coordinates
-Users can set their own coordinates using arguments `latitude` and `longitude`. I will illustrate it with a dataset `circassian` built into a package `lingtypology`. This dataset comes from fieldworks during the 2011-2016 and contain list of Circassian villages
+Users can set their own coordinates using arguments `latitude` and `longitude`. I will illustrate it with a dataset `circassian` built into a package `lingtypology`. This dataset comes from fieldworks during the 2011-2016 and contains a list of Circassian villages
 ```R
 map.feature(languages = circassian$language,
             features = circassian$languoid,
@@ -87,7 +87,7 @@ map.feature(languages = df$language, features = df$features, color = c("yellowgr
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/7.jpeg)
 
 ## Set control box
-The `map.feature` function automatically generates a control box which allows users to toggle the visibility of points or features. Some times it can become useless, since there are huge amount of points or features. For this purpose there is an argument `control` in the `map.feature` function:
+The `map.feature` function automatically generates a control box which allows users to toggle the visibility of points or features. Sometimes it can become useless, since there are huge amount of points or features. For this purpose there is an argument `control` in the `map.feature` function:
 ```R
 map.feature(lang.aff("Sign Language"), control = FALSE)
 ```
