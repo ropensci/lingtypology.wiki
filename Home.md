@@ -12,4 +12,3 @@ Load package:
 ```R
 library(lingtypology)
 ```
-For that who is new to R, I let myself to note, that package should be loaded 
