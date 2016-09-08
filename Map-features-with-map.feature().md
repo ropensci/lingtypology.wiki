@@ -91,7 +91,7 @@ palette:
 ```R
 df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
                  features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
-set.seed(3249)
+set.seed(48)
 map.feature(languages = df$language, features = df$features)
 ```
 
