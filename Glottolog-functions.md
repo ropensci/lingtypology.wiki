@@ -9,7 +9,7 @@ Most of all functions in `lingtypology` have the same syntax: **what you need.wh
 * **long.lang()** — get longitude by languoid
 
 Some of them help to define a vector of languoids.
-* **lang.aff()** — get affiliation by languoid
+* **lang.aff()** — get languoid by affiliation
 * **lang.iso()** — get languoid by ISO 639-3 code
 
 Another important functionality is creating interactive maps based on features and languoids sets (see the [the next section](https://github.com/agricolamz/lingtypology/wiki/2.-Creating-maps))
