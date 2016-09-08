@@ -86,6 +86,15 @@ map.feature(languages = df$language, features = df$features, color = c("yellowgr
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/7.jpeg)
 
+Since colors by default are chosen randomly, it is better to use function `set.seed` to get reproducible color 
+palette:
+```R
+df <- data.frame(language = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
+                 features = c("polysynthetic", "polysynthetic", "fusional", "fusional", "fusional"))
+set.seed(3249)
+map.feature(languages = df$language, features = df$features)
+```
+
 ## Set control box
 The `map.feature` function automatically generates a control box which allows users to toggle the visibility of points or features. Sometimes it can become useless, since there are huge amount of points or features. For this purpose there is an argument `control` in the `map.feature` function:
 ```R
