@@ -69,3 +69,8 @@ aff.lang("Adyge")
 # In is.glottolog(x[i], response = T) :
 # Languoid Adyge is absent in our database. Did you mean Aduge, Adyghe?
 ```
+
+### 1.4 Changes in glottolog database
+Unfortunately, [Glottolog database (v. 2.7)](http://glottolog.org/) is not perfect, so it have been partly changed. Here are some changes:
+* Added some Dargwa languages: Akusha, Chirag, Cudaxar, Itsari, Kajtak, Kubachi, Tanti, Mehweb. Dargwa language is steel in database, so one can use Dargwa or any Dargwa language listed above.
+* Tabassaran renamed as Tabasaran
