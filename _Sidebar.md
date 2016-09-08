@@ -4,6 +4,7 @@
   * [Command Name's Syntax](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions#11-command-names-syntax)
   * [Base Functions](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions#12-using-base-functions)
   * [Spell Checker](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions#13-spell-checker-look-carefully-at-warnings)
+  * [Glottolog's changes](https://github.com/agricolamz/lingtypology/wiki/Glottolog-functions#14-changes-in-glottolog-database)
 * [Creating Maps](https://github.com/agricolamz/lingtypology/wiki/Map-features-with-map.feature())
   * [Base Maps](https://github.com/agricolamz/lingtypology/wiki/Map-features-with-map.feature()#base-maps)
   * [Set Features](https://github.com/agricolamz/lingtypology/wiki/Map-features-with-map.feature()#set-features)
