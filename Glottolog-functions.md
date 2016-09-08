@@ -72,5 +72,5 @@ aff.lang("Adyge")
 
 ## 1.4 Changes in the glottolog database
 Unfortunately, [Glottolog database (v. 2.7)](http://glottolog.org/) is not perfect, so it have been partly changed. Here are some changes:
-* Added some Dargwa languages: Akusha, Chirag, Cudaxar, Itsari, Kajtak, Kubachi, Tanti, Mehweb. Dargwa language is steel in database, so one can use Dargwa or any Dargwa language listed above.
-* Tabassaran is renamed Tabasaran
+* Added some Dargwa languages: Akusha, Chirag, Cudaxar, Itsari, Kajtak, Kubachi, Tanti, Mehweb. Dargwa language is steel in database, so one can use Dargwa or any Dargwa language listed above. (07.09.2016)
+* Tabassaran is renamed Tabasaran (07.09.2016)
