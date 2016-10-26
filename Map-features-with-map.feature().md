@@ -101,3 +101,11 @@ The `map.feature` function automatically generates a control box which allows us
 map.feature(lang.aff("Sign Language"), control = FALSE)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/8.jpeg)
+
+## Set layouts and other leaflet features
+Since `lingtypology` package is based on [`leaflet` package](https://rstudio.github.io/leaflet/), it is possible to add some map features from that package using the magrittr pipe operator (%>%). For example many popular basemaps can be added using the addProviderTiles() function from [`leaflet` package](https://rstudio.github.io/leaflet/) ([here](https://leaflet-extras.github.io/leaflet-providers/preview/index.html) is the complete set of basemaps).
+```R
+map.feature(df$lang, df$feature, df$popup) %>% 
+addProviderTiles("Stamen.Toner")
+```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/9.jpeg)
