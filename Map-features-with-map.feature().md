@@ -108,4 +108,4 @@ Since `lingtypology` package is based on [`leaflet` package](https://rstudio.git
 map.feature(df$lang, df$feature, df$popup) %>% 
 addProviderTiles("Stamen.Toner")
 ```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/9.jpeg)
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/9.png)
