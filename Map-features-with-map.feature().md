@@ -102,6 +102,17 @@ map.feature(lang.aff("Sign Language"), control = FALSE)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/8.jpeg)
 
+## Set additional set of features using strokes
+The `map.feature` function has additional argument `stroke.features`. Using this argument it became possible to show two independent set of features on one map. By default strokes are colored in gray, but user can set their own colors using argument `stroke.color`:
+```R
+map.feature(circassian$language,
+            features = circassian$languoid,
+            stroke.features = circassian$language,
+            latitude = circassian$latitude,
+            longitude = circassian$longitude)
+```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/10.jpeg)
+
 ## Set layouts and other leaflet features
 Since `lingtypology` package is based on [`leaflet` package](https://rstudio.github.io/leaflet/), it is possible to add some map features from that package using the magrittr pipe operator (`%>%`). For example many popular basemaps can be added using the `addProviderTiles()` function from [`leaflet` package](https://rstudio.github.io/leaflet/) ([here](https://leaflet-extras.github.io/leaflet-providers/preview/index.html) is the complete set of basemaps).
 ```R
