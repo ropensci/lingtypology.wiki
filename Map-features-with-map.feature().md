@@ -103,7 +103,7 @@ map.feature(lang.aff("Sign Language"), control = FALSE)
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/8.jpeg)
 
 ## Set additional set of features using strokes
-The `map.feature` function has additional argument `stroke.features`. Using this argument it became possible to show two independent set of features on one map. By default strokes are colored in gray, but user can set their own colors using argument `stroke.color`:
+The `map.feature` function has additional argument `stroke.features`. Using this argument it became possible to show two independent set of features on one map. By default strokes are colored in gray (so for two levels it will be black and white, for three --- black, grey, white end so on), but user can set their own colors using argument `stroke.color`:
 ```R
 map.feature(circassian$language,
             features = circassian$languoid,
