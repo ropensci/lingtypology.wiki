@@ -113,9 +113,30 @@ map.feature(circassian$language,
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/10.jpeg)
 
+It is important to note that `stroke.features` can work with `NA` values. The function won't plot anything if there is `NA` value. Lets set a language value to `NA` in all Baksan villages from the circassian dataset
+```R
+library(dplyr)
+# create newfeature variable
+newfeature <- circassian
+# set language feature of the Baksan villages to NA and reduce newfeature from dataframe to vector
+newfeature %>% 
+  mutate(language = replace(language, languoid == "Baksan", NA)) %>% 
+  select(language) %>% 
+  unlist() ->
+  newfeature
+# create a map
+map.feature(circassian$language,
+            features = circassian$languoid, 
+            latitude = circassian$latitude,
+            longitude = circassian$longitude,
+            stroke.features = newfeature)
+```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/11.jpeg)
+
 ## Set layouts and other leaflet features
 Since `lingtypology` package is based on [`leaflet` package](https://rstudio.github.io/leaflet/), it is possible to add some map features from that package using the magrittr pipe operator (`%>%`). For example many popular basemaps can be added using the `addProviderTiles()` function from [`leaflet` package](https://rstudio.github.io/leaflet/) ([here](https://leaflet-extras.github.io/leaflet-providers/preview/index.html) is the complete set of basemaps).
 ```R
+library(dplyr) # for correct work of %>% operator
 df <- data.frame(lang = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
    feature = c("polysynthetic", "polysynthetic", "fusion", "fusion", "fusion"),
    popup = c("Adyghe", "Adyghe", "Slavic", "Slavic", "Slavic"))
