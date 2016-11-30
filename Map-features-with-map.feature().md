@@ -111,7 +111,7 @@ map.feature(circassian$language,
             latitude = circassian$latitude,
             longitude = circassian$longitude)
 ```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/10.jpeg)
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/12.jpeg)
 
 It is important to note that `stroke.features` can work with `NA` values. The function won't plot anything if there is `NA` value. Lets set a language value to `NA` in all Baksan villages from the circassian dataset
 ```R
