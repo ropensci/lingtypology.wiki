@@ -72,6 +72,7 @@ aff.lang("Adyge")
 
 ## 1.4 Changes in the glottolog database
 Unfortunately, [Glottolog database (v. 2.7)](http://glottolog.org/) is not perfect, so it have been partly changed. Here are some changes:
-* Added some Dargwa languages: Akusha, Chirag, Cudaxar, Itsari, Kajtak, Kubachi, Tanti, Mehweb. Dargwa language is steel in database, so one can use Dargwa or any Dargwa language listed above. (07.09.2016)
+* Added some Dargwa languages: Chirag, Cudaxar, Itsari, Kajtak, Kubachi, Tanti, Mehweb. Dargwa language is steel in database, so one can use Dargwa or any Dargwa language listed above. (07.09.2016)
 * Tabassaran is renamed Tabasaran (07.09.2016)
 * Added coordinates to Silesian and Slavomolisano (11.09.2016)
+* North Azerbaijani is renamed Azerbaijani. Added some Dargwa languages: Amuzgi-Shiri, Gapshima, North-Dargwa, Verhnevurkunskij. Added some Avar dialects: Avar (Andalal), Avar (Antsukh), Avar (Batlukh), Avar (Gid), Avar (Karah), Avar (Karata), Avar (Zakatal)  (11.12.2016)
