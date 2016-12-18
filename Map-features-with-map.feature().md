@@ -103,7 +103,7 @@ map.feature(lang.aff("Sign Language"), control = FALSE)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/8.jpeg)
 
-To disable the automatically generated legend there is an argument  `legend` in the `map.feature` function, that can be set to `FALSE`.
+To disable the automatically generated legend there is an argument  `legend` in the `map.feature` function that can be set to `FALSE`.
 
 ## Set an additional set of features using strokes
 The `map.feature` function has an additional argument `stroke.features`. Using this argument it becomes possible to show two independent sets of features on one map. By default strokes are colored in grey (so for two levels it will be black and white, for three --- black, grey, white end so on), but users can set their own colors using the argument `stroke.color`:
