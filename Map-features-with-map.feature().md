@@ -136,6 +136,9 @@ map.feature(circassian$language,
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/11.jpeg)
 
+## Set radius and opacity
+
+
 ## Set layouts and other leaflet features
 Since the `lingtypology` package is based on the [`leaflet` package](https://rstudio.github.io/leaflet/), it is possible to add some map features from that package using the magrittr pipe operator (`%>%`). For example many popular base-maps can be added using the `addProviderTiles()` function from the [`leaflet` package](https://rstudio.github.io/leaflet/) ([here](https://leaflet-extras.github.io/leaflet-providers/preview/index.html) is the complete set of base-maps).
 ```R
