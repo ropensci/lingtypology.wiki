@@ -13,4 +13,5 @@
   * [Set Colors](https://github.com/agricolamz/lingtypology/wiki/Map-features-with-map.feature()#set-colors)
   * [Set Control Box and Legend](https://github.com/agricolamz/lingtypology/wiki/Map-features-with-map.feature()#set-control-box-and-legend)
   * [Set Strokes](https://github.com/agricolamz/lingtypology/wiki/Map-features-with-map.feature()#set-additional-set-of-features-using-strokes)
+  * [Set Radius and Opacity](https://github.com/agricolamz/lingtypology/wiki/Map-features-with-map.feature()#set-radius-and-opacity) 
   * [Set Layouts](https://github.com/agricolamz/lingtypology/wiki/Map-features-with-map.feature()#set-layouts-and-other-leaflet-features)
