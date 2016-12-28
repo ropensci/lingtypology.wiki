@@ -154,7 +154,7 @@ map.feature(circassian$language,
             stroke.features = circassian$language,
             latitude = circassian$latitude,
             longitude = circassian$longitude,
-            opacity = 0.7, stroke.opacity = 0.4)
+            opacity = 0.7, stroke.opacity = 0.6)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/14.jpeg)
 
