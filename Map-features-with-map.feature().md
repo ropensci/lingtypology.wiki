@@ -137,7 +137,26 @@ map.feature(circassian$language,
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/11.jpeg)
 
 ## Set radius and opacity
+All markers have their own radius and opacity, so it can be set by users. Just use arguments `radius`, `stroke.radius`, `opacity` and `stroke.opacity`:
+```R
+map.feature(circassian$language,
+            features = circassian$languoid,
+            stroke.features = circassian$language,
+            latitude = circassian$latitude,
+            longitude = circassian$longitude,
+            radius = 7, stroke.radius = 13)
+```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/13.jpeg)
 
+```R
+map.feature(circassian$language,
+            features = circassian$languoid,
+            stroke.features = circassian$language,
+            latitude = circassian$latitude,
+            longitude = circassian$longitude,
+            opacity = 0.7, stroke.opacity = 0.4)
+```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/14.jpeg)
 
 ## Set layouts and other leaflet features
 Since the `lingtypology` package is based on the [`leaflet` package](https://rstudio.github.io/leaflet/), it is possible to add some map features from that package using the magrittr pipe operator (`%>%`). For example many popular base-maps can be added using the `addProviderTiles()` function from the [`leaflet` package](https://rstudio.github.io/leaflet/) ([here](https://leaflet-extras.github.io/leaflet-providers/preview/index.html) is the complete set of base-maps).
