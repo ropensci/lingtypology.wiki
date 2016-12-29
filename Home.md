@@ -3,7 +3,11 @@ The `lingtypology` package connects R with the [Glottolog database (v. 2.7)](htt
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/6.jpeg)
 
 ## Installation
-Get the last version from GitHub:
+Get the stable version from CRAN:
+```R
+install.packages("lingtypology")
+```
+… or get the development version from GitHub:
 ```R
 install.packages("devtools")
 devtools::install_github("agricolamz/lingtypology", dependencies = TRUE)
