@@ -32,12 +32,6 @@ map.feature(df$language, df$features)
 ```
 As shown in the picture above, all points are grouped by feature, colored and counted. As before, a pop-up box appears when markers are clicked. A control feature allows users to toggle the visibility of points grouped by feature.
 
-There is a `title` argument for adding a title to the legend:
- ```R
-map.feature(df$language, df$features, title = "morphological type")
-```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/3.jpeg)
-
 ## Set pop-up boxes
 Sometimes it is a good idea to add some additional information to pop-up boxes, e.g. language affiliation,  references or even examples. In order to do so, first of all we need to create an extra vector of strings in our dataframe:
 ```R
@@ -116,7 +110,7 @@ map.feature(circassian$language,
             longitude = circassian$longitude,
             control = FALSE)
 ```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/8.jpeg)
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/9.jpeg)
 It is important to note that `stroke.features` can work with `NA` values. The function won't plot anything if there is an `NA` value. Let's set a language value to `NA` in all Baksan villages from the `circassian` dataset
 ```R
 library(dplyr)
@@ -137,6 +131,7 @@ map.feature(circassian$language,
             stroke.features = newfeature,
             control = FALSE)
 ```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/10.jpeg)
 
 ### 3.8 Set radii and an opacity feature
 All markers have their own radius and opacity, so it can be set by users. Just use arguments `radius`, `stroke.radius`, `opacity` and `stroke.opacity`:
@@ -150,6 +145,7 @@ map.feature(circassian$language,
             control = FALSE,
             radius = 7, stroke.radius = 13)
 ```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/11.jpeg)
 ```R
 set.seed(7)
 map.feature(circassian$language,
@@ -160,6 +156,7 @@ map.feature(circassian$language,
             control = FALSE,
             opacity = 0.7, stroke.opacity = 0.6)
 ```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/12.jpeg)
 
 ## 3.9 Customizing legends
 By default legend appear in the left bottom corner. If there are stroke features, two legends are generated. There are additional arguments that control appearence and title of the legends.
@@ -173,6 +170,7 @@ map.feature(circassian$language,
             control = FALSE,
             legend = FALSE, stroke.legend = TRUE)
 ```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/13.jpeg)
 ```R
 set.seed(7)
 map.feature(circassian$language,
@@ -183,6 +181,7 @@ map.feature(circassian$language,
             control = FALSE,
             title = "Circassian dialects", stroke.title = "Languages")
 ```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/14.jpeg)
 
 ## 3.10 Set layouts and other leaflet features
 Since the `lingtypology` package is based on the [`leaflet` package](https://rstudio.github.io/leaflet/), it is possible to add some map features from that package using the magrittr pipe operator (`%>%`). For example many popular base-maps can be added using the `addProviderTiles()` function from the [`leaflet` package](https://rstudio.github.io/leaflet/) ([here](https://leaflet-extras.github.io/leaflet-providers/preview/index.html) is the complete set of base-maps).
@@ -195,3 +194,4 @@ set.seed(7)
 map.feature(df$lang, df$feature, df$popup) %>% 
 addProviderTiles("Stamen.Toner")
 ```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/15.jpeg)
