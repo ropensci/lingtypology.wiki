@@ -105,17 +105,18 @@ map.feature(lang.aff("Sign Language"), control = FALSE)
 
 To disable the automatically generated legend there is an argument  `legend` in the `map.feature` function that can be set to `FALSE`.
 
-## Set an additional set of features using strokes
+### 3.7 Set an additional set of features using strokes
 The `map.feature` function has an additional argument `stroke.features`. Using this argument it becomes possible to show two independent sets of features on one map. By default strokes are colored in grey (so for two levels it will be black and white, for three --- black, grey, white end so on), but users can set their own colors using the argument `stroke.color`:
 ```R
+set.seed(7)
 map.feature(circassian$language,
             features = circassian$languoid,
             stroke.features = circassian$language,
             latitude = circassian$latitude,
-            longitude = circassian$longitude)
+            longitude = circassian$longitude,
+            control = FALSE)
 ```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/12.jpeg)
-
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/8.jpeg)
 It is important to note that `stroke.features` can work with `NA` values. The function won't plot anything if there is an `NA` value. Let's set a language value to `NA` in all Baksan villages from the `circassian` dataset
 ```R
 library(dplyr)
@@ -128,44 +129,69 @@ newfeature %>%
   unlist() ->
   newfeature
 # create a map
+set.seed(7)
 map.feature(circassian$language,
             features = circassian$languoid, 
             latitude = circassian$latitude,
             longitude = circassian$longitude,
-            stroke.features = newfeature)
+            stroke.features = newfeature,
+            control = FALSE)
 ```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/11.jpeg)
 
-## Set radius and opacity
+### 3.8 Set radii and an opacity feature
 All markers have their own radius and opacity, so it can be set by users. Just use arguments `radius`, `stroke.radius`, `opacity` and `stroke.opacity`:
 ```R
+set.seed(7)
 map.feature(circassian$language,
             features = circassian$languoid,
             stroke.features = circassian$language,
             latitude = circassian$latitude,
             longitude = circassian$longitude,
+            control = FALSE,
             radius = 7, stroke.radius = 13)
 ```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/13.jpeg)
-
 ```R
+set.seed(7)
 map.feature(circassian$language,
             features = circassian$languoid,
             stroke.features = circassian$language,
             latitude = circassian$latitude,
             longitude = circassian$longitude,
+            control = FALSE,
             opacity = 0.7, stroke.opacity = 0.6)
 ```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/14.jpeg)
 
-## Set layouts and other leaflet features
+## 3.9 Customizing legends
+By default legend appear in the left bottom corner. If there are stroke features, two legends are generated. There are additional arguments that control appearence and title of the legends.
+```R
+set.seed(7)
+map.feature(circassian$language,
+            features = circassian$languoid,
+            stroke.features = circassian$language,
+            latitude = circassian$latitude,
+            longitude = circassian$longitude,
+            control = FALSE,
+            legend = FALSE, stroke.legend = TRUE)
+```
+```R
+set.seed(7)
+map.feature(circassian$language,
+            features = circassian$languoid,
+            stroke.features = circassian$language,
+            latitude = circassian$latitude,
+            longitude = circassian$longitude,
+            control = FALSE,
+            title = "Circassian dialects", stroke.title = "Languages")
+```
+
+## 3.10 Set layouts and other leaflet features
 Since the `lingtypology` package is based on the [`leaflet` package](https://rstudio.github.io/leaflet/), it is possible to add some map features from that package using the magrittr pipe operator (`%>%`). For example many popular base-maps can be added using the `addProviderTiles()` function from the [`leaflet` package](https://rstudio.github.io/leaflet/) ([here](https://leaflet-extras.github.io/leaflet-providers/preview/index.html) is the complete set of base-maps).
 ```R
-library(dplyr) # for correct work of %>% operator
+library(leaflet) # for correct work of %>% operator
 df <- data.frame(lang = c("Adyghe", "Kabardian", "Polish", "Russian", "Bulgarian"),
    feature = c("polysynthetic", "polysynthetic", "fusion", "fusion", "fusion"),
    popup = c("Adyghe", "Adyghe", "Slavic", "Slavic", "Slavic"))
+set.seed(7)
 map.feature(df$lang, df$feature, df$popup) %>% 
 addProviderTiles("Stamen.Toner")
 ```
-![](http://web-corpora.net/~agricolamz/maps/lingtypology/9.jpeg)
