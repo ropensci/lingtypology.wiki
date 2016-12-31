@@ -26,6 +26,14 @@ map.feature(languages = df$language, features = df$features)
 ```
 ![](http://web-corpora.net/~agricolamz/maps/lingtypology/2.jpeg)
 
+Since colors are chosen randomly by default, it is better to use the function `set.seed` to get reproducible color 
+palette (or choose colors by yourself, see section 3.5):
+```R
+set.seed(40)
+map.feature(languages = df$language, features = df$features)
+```
+![](http://web-corpora.net/~agricolamz/maps/lingtypology/3.jpeg)
+
 Like in most R functions, it is not necessary to name all arguments, so the same result can be obtained by:
  ```R
 map.feature(df$language, df$features)
